@@ -1,0 +1,301 @@
+complexity	query
+simple	PTR and PTS for line 6 please.
+complex	Reconstruct the payable figure without counting the brought-forward subtotal twice.
+simple	Leave out the analysis and transcribe all the line items.
+simple	Find the needle gauge and length on the syringe line.
+simple	Sort the printed unit prices in ascending order.
+complex	Determine if the vendor used actual or volumetric weight to calculate freight.
+complex	Can the two saline sizes be compared per litre despite different bottle deposits?
+simple	Multiply the number of cartons by the quoted packs per carton.
+simple	Which line has the stated tax identifier?
+complex	Would the scheme still beat the cash discount if half the bonus stock expired?
+simple	Note any lines where no catalogue ID is given.
+complex	Extract the price tiers and then recommend one for an order of 125 packs.
+simple	Which items have a zero rate?
+complex	Reprice the quote if the extra discount applies only to units above the threshold.
+complex	Would ordering one extra carton activate a lower rate for the whole quantity?
+complex	Give me a table of discrepancies with the calculation that supports each finding.
+complex	Compare the lease and purchase options over the full quoted term, accounting for deposits.
+simple	Without deciding which terms win, list all the rates they offered.
+complex	Compare the cost impact of paying early versus using the volume rebate.
+complex	Model the worst-case cash impact of simultaneously exercising the two guarantees.
+complex	Apportion freight by line value and recalculate each product's landed unit cost.
+simple	Which supplier issued this quotation?
+complex	Check whether the vendor's claimed savings include the free packs twice.
+complex	Work out the cheapest dispatch schedule that respects the per-trip weight limit.
+simple	Copy the quoted cold storage surcharge exactly as shown.
+simple	Does the vendor mention replacements for damaged goods?
+complex	Compare pickup and delivery under the vendor's fuel surcharge terms.
+complex	Find the cheapest way to get at least 250 strips using the quoted pack sizes.
+simple	Show only the 500 mg tablets.
+simple	Copy the item codes into a table.
+complex	How far could the exchange rate move before the fixed rupee option wins?
+simple	Subtract the quoted net price from the MRP.
+complex	Match equivalent pack descriptions written as 10×10 and 100 tablets, checking the strength too.
+simple	In the vendor form, is the proposed dispatch marked immediate?
+complex	Explain why the two state tax amounts don't add up to the tax summary.
+complex	Determine which quotation revision applies when page 2 has an older date than page 1.
+complex	Which delivery zone would apply to the destination listed on the offer?
+simple	Does this quotation include a cess column?
+simple	What does the asterisk beside the rate refer to?
+simple	Any penalty clause listed?
+complex	Evaluate the extra cost of sending only the refrigerated items by express service.
+complex	Assess how much the unreadable freight digit could change the final cost.
+complex	Is the advance credited against the final instalment or charged on top of it? Justify from the totals.
+simple	Is there a drug licence number anywhere on the quote?
+complex	Can we claim a replacement if damage is discovered five days after delivery?
+simple	Copy the pack notation exactly, including the multiplication signs.
+complex	Which quoted batches satisfy a minimum of nine months remaining on arrival?
+complex	Identify how much of the variance is due to rounding versus incorrect rates.
+complex	Which pack combination minimises leftovers for 430 tablets at the quoted rates?
+simple	Which total is labelled payable?
+simple	How many vials are in the quoted pack?
+complex	Compare the refund and replacement choices after deducting return freight.
+simple	Group the medicines under their printed dosage forms.
+complex	Estimate the total if freight attracts the same GST rate as the goods.
+simple	Extract the base rate before any scheme discount.
+simple	Does dispatch start from payment or order confirmation according to the wording?
+complex	Determine whether the minimum quantities make the discount worthwhile.
+simple	What is the maximum retail price of the last product?
+complex	Separate one-time charges from recurring costs and estimate the two-year spend.
+complex	Identify duplicate products even when the brand names have different spellings.
+complex	Check for duplicate tax where a GST-inclusive rate also has a tax line.
+complex	Why does the total go down when the packing charge is added?
+simple	Just show the printed comparison between the brands.
+complex	Can the last lot arrive by 30 June under the staggered dispatch plan?
+complex	Identify which items lose their discount if we drop the optional accessories.
+complex	Should we combine the two products to qualify for a mixed-case discount?
+complex	Trace the discrepancy to a specific HSN group if the tax subtotal is off.
+simple	What time limit does the supplier set for reporting breakage?
+simple	Can you find the number of strips in this quotation?
+complex	Can we buy exactly 75 vials under the minimum and case-multiple rules?
+simple	Describe the shipping condition using the words in the quotation.
+simple	Copy the order cancellation policy in full.
+complex	Determine the maximum restocking charge if the optional items are cancelled.
+complex	Explain how the order cancellation cutoff interacts with the non-refundable advance.
+complex	Is the early-payment rebate enough to offset the quoted bank charges?
+simple	Extract all the discounts and payment terms exactly as quoted.
+simple	Show any exclusions from the equipment warranty.
+simple	How many sachets are in a box?
+complex	Reconcile the milestone percentages with the rupee amounts beside them.
+complex	Determine the break-even quantity for these supplier discounts.
+complex	Does the packaging guarantee cover the entire transit time under the slowest option?
+complex	Compare the effective cost of a tablet across different pack sizes.
+complex	Assess whether faster delivery justifies the higher price.
+complex	Work out the true percentage saved relative to MRP after including bonus units.
+simple	Keep both occurrences of the repeated row when you transcribe the table.
+complex	Optimise the mix of large and small bottles under ₹8,000 without exceeding 30 litres.
+simple	Count the medicine rows on the first page.
+complex	Which parts would be excluded from both the warranty and the service plan?
+complex	Which three points should we clarify first to avoid unexpected costs?
+simple	Quote number please.
+complex	Could the alternative be good value despite the transport premium?
+complex	Evaluate the risk of accepting short-dated stock under the no-return clause.
+complex	Determine the maximum number of complete kits available from the listed component quantities.
+simple	Which rows are marked generic?
+simple	Tell me if a blank quantity exists in this sheet.
+simple	Extract the delivery terms for Pune only.
+simple	List the glove sizes in the quote.
+complex	Determine which decimal placement makes the scanned rate consistent with quantity and amount.
+simple	What flavour is specified for the quoted suspension?
+complex	What happens to the total cost if we miss the minimum purchase commitment?
+simple	Does the vendor mention a country of origin?
+complex	Resolve the gap between the price slab ending at 99 boxes and the next one starting at 101.
+complex	Decide whether free samples count towards the minimum order value under these terms.
+complex	Which glove box is cheaper per pair after converting the box marked in pieces?
+simple	Give me the contact person for pricing questions.
+simple	Put one medicine per line and leave out the prices.
+simple	Transpose the two existing price columns into one list.
+simple	Tell me what the vendor calls its lowest-cost pack.
+simple	Copy the billing and shipping addresses separately.
+simple	Which entries include the text delivery included?
+simple	Does the quoted brand name include XR?
+simple	Sum the quantities in the paid units column only.
+complex	Assess how the no-stacking clause affects the advertised net rate.
+complex	Investigate whether the repeated item code refers to two different formulations.
+complex	Are the two prices equivalent once both are expressed per millilitre?
+complex	Determine whether the credit clock starts at dispatch or receipt when the clauses disagree.
+complex	Explain the discrepancy between the number of cases in the summary and the item breakdown.
+simple	Show all items above ₹1,000 per pack.
+complex	Compare a flat rebate with the progressive slabs for 600 units.
+complex	Assess the impact of a three-day payment delay on the reserved stock window.
+simple	Convert the 0.5 L pack on row 3 to mL.
+simple	Put the listed medicine names and batch numbers in a table.
+simple	Divide the quoted price for 100 gloves by 100.
+simple	What PAN has the vendor provided?
+complex	Estimate the INR total using the exchange rate and conversion fee printed here.
+simple	How many entries in the table are for syringes?
+simple	Find the quoted freight charge for this shipment.
+simple	When the table has no freight figure keep the field empty.
+simple	Read the reference to the enquiry that prompted the quote.
+complex	Will the rebates offset what we spend on additional inventory?
+complex	Which line contributes most to the difference between list value and net payable?
+simple	What discount does the quotation state?
+complex	Don't rank by sticker price alone. Compare the effective prices after tax and free goods.
+simple	List the catalogue numbers in page order, keeping leading zeros.
+complex	Does the delivery promise conflict with the production lead time?
+complex	Can we split this shipment without losing free delivery under the stated conditions?
+complex	Which amount should we use for budgeting if the quote shows both ex-works and delivered prices?
+simple	Read the model number of the quoted nebuliser.
+complex	Compare both payment proposals and recommend the more economical one.
+simple	Which shipper did the supplier name?
+complex	Estimate the earliest arrival if we pay on the quotation date and dispatch takes five working days.
+simple	Where is the vendor's registered office?
+simple	Read me their explanation of the cooling charge.
+simple	Read the last four digits of the bank account on the offer.
+simple	If they mention delayed payment, copy the interest rate.
+simple	Is the security deposit refundable according to the quote?
+complex	Find the break-even weight for the two courier schedules.
+simple	Extract the medicine name and dosage strength from this quote.
+complex	Does rounding each row separately explain the extra ₹2 at the bottom?
+complex	Estimate the procurement exposure under a six-week delay.
+complex	Should we add the maintenance package if we need two visits at the listed call-out rate?
+simple	Which branch sent this offer?
+complex	Determine whether GST was applied before or after the trade discount.
+simple	Any sugar-free syrups in this quote?
+complex	Reconstruct the missing pack count using the quoted units, cartons and loose strips.
+complex	If we accept on the final day, will the price hold through the quoted dispatch window?
+simple	Show only the records marked incomplete.
+simple	Show the packing details for the antibiotic.
+simple	List the stock status next to each item code.
+simple	Give the brand printed alongside the international generic name.
+complex	Check the shelf-life promise against the manufacturing and expiry dates for each batch.
+complex	Compare the quoted warranty extensions on cost per additional covered month.
+complex	Does agreeing to the minimum volume pay off after allowing for expiry?
+complex	Which payment schedule leaves the smallest balance due before dispatch?
+simple	What is the quoted unit for oxygen, litres or cylinders?
+complex	Assess whether the quoted unit price is per box or per strip from the extended amount.
+complex	Explain the price difference between these two seemingly identical items.
+simple	Read out the CGST and SGST on this quotation separately.
+complex	Identify which items risk delaying the entire shipment under the ship-together clause.
+complex	Find the most economical way to distribute the split case quantities.
+simple	Print the cost headings exactly as provided.
+simple	What are the scheduled monthly quantities?
+complex	Prioritise the commercial risks in this quotation and cite the clause behind each one.
+simple	What exact comparison did the supplier print in the description?
+simple	Give me the amount due at booking as printed.
+simple	Which city is named in the supplier's jurisdiction clause?
+complex	Decide whether the signature covers the optional items added below it, using only the wording here.
+complex	If we need 90 units, is paying the handling fee cheaper than ordering the 100-unit minimum?
+simple	Is the quoted gauze marked sterile or non-sterile?
+complex	Can we infer the obscured quantity uniquely from the rate and discounted total?
+complex	Can we tell whether the handwritten correction supersedes the typed price?
+simple	What IGST amount is shown for freight?
+simple	Quote the vendor's recommended pack without adding your own opinion.
+complex	Which missing details should we ask the vendor for before relying on the total?
+simple	What annual maintenance rate is shown for year two?
+simple	What shelf life is guaranteed at dispatch?
+complex	Explain whether the transit period is included in the promised lead time.
+simple	Do we have a quoted MRP for the second item?
+simple	What's the revision number in the quotation header?
+simple	Just the listed rate for each size, please.
+simple	Is the discount scheme marked as optional?
+complex	Investigate which delivery trigger the revised credit terms refer to.
+complex	Which currency option is cheaper after allowing for the quoted remittance fee?
+simple	What payment methods does the vendor accept?
+complex	Do any obligations contradict the return guarantee?
+complex	Flag mismatches between the strength in the description and the strength column.
+complex	Which interpretation of 12+1 is consistent with the billed quantity and free stock?
+complex	Which lot is better value per month of remaining shelf life?
+simple	Return the first five rows as CSV with the original headers.
+simple	Do not calculate which pack works out cheaper; just list the quoted amounts.
+complex	Determine the gap in coverage between warranty expiry and the first maintenance period.
+complex	Can we place the order with ₹20,000 upfront including the refundable deposit?
+simple	Group lines by HSN and show the quantity on each line.
+simple	Does the quote say prices are firm?
+simple	What GST rate is printed beside this medicine?
+complex	What happens to the freight waiver if the discounted value drops below ₹5,000?
+simple	Return the line items as JSON.
+complex	Determine whether the optional sensor is counted in the equipment subtotal.
+complex	Work out whether the kit price already covers all components priced underneath it.
+simple	What is the composition printed for the combination tablet?
+complex	Evaluate the trade-off between a longer guarantee and a smaller refund.
+simple	Under purchase limitations, quote the stated maximum.
+complex	Would a partial return void the original quantity discount?
+complex	Estimate the usable shelf life lost if the vendor takes the longest quoted lead time.
+complex	Could minimum-order charges reverse our initial ranking?
+simple	Who is this quotation addressed to?
+complex	Resolve the conflict between the amount in words and the numeric total.
+simple	Which items are excluded from the promotional offer?
+complex	Can the tax shown be reproduced from the listed taxable bases and rates?
+simple	Which row contains the catalog reference?
+complex	Compare the branch details and flag any contradictions in where to send payment.
+simple	Are demo units listed as chargeable?
+simple	Give me the MRP and the discount fields.
+complex	Compare the tax treatments of the paid and complimentary units in this quote.
+complex	Explain why the unit price fell but the order total increased.
+simple	What are all of the quoted strengths?
+complex	Explain how splitting the purchase across quarters changes tier eligibility.
+complex	Estimate the net refund if one carton is returned unopened after the stated grace period.
+complex	Check for inconsistencies between the vendor name on the seal and the quotation header.
+simple	Show the original quote date, not the date it was reprinted.
+complex	Without just repeating the stated prices, estimate the real landed cost.
+simple	Can you read the labels of columns A to G?
+simple	What material is listed for the gloves on offer?
+simple	How many test strips come with the meter?
+simple	Which items are labelled out of stock?
+simple	What's included in the quoted dressing kit?
+complex	Will the available quantity cover the quoted order once damaged-stock exclusions are applied?
+complex	Show how a free carton changes the effective amount paid per strip.
+simple	How many free strips are promised per ten paid strips?
+complex	List the unclear charges and explain which ones prevent a reliable landed cost calculation.
+simple	Give the dimensions of one shipping case.
+simple	Rename the presentation field to pack size and keep the original values.
+complex	Do the numbers suggest sequential discounts or a single combined percentage?
+simple	Copy the original and revised amounts onto separate lines.
+complex	Is the 10+2 scheme better value than 15% off for the quoted quantity?
+simple	What's written under total landed amount?
+simple	List the vendor's phone number and sales email.
+complex	Compare the bundle with buying its contents separately, including mandatory accessories.
+simple	Is there a scheduled price reset date in the quotation?
+complex	Determine a break-even point for the alternative transport option.
+simple	What is the minimum order quantity on this offer?
+simple	Extract the drug strength from each row of the quotation.
+complex	Does the GSTIN in the footer conflict with the one beside the supplier address?
+complex	Identify contradictions between the temperature requirements and the offered shipping conditions.
+simple	Which fields on the last page of the quotation are unreadable?
+complex	Assess the risk of paying the beneficiary named here when its name differs from the vendor's.
+complex	Which option in this quote is cheaper after applying the volume discounts?
+simple	Find all products with a visible lot number.
+complex	Normalise the quoted costs to ₹ per gram of active ingredient for the matching powder lines.
+simple	Which currency is used in the supplier terms?
+complex	Which tax rate is implied by the net amount when the GST cell is blank?
+simple	Return every stated fee, even the handling charge.
+simple	How long does the vendor say installation takes?
+complex	Does making two payments instead of one make the deal more attractive?
+complex	Explain why there are two different validity periods on this quote.
+simple	How many weeks are given as the lead time?
+complex	Why do two packs with the same MRP have different net prices?
+complex	Investigate whether installation has been included twice in the equipment price.
+complex	Assess the cost impact of the annual escalation cap over three renewals.
+complex	We have their advertised total. Independently verify how it was built up.
+simple	Copy the taxable value before rounding.
+simple	How long is the offer valid in days?
+complex	What would we owe after 45 days under the quoted late-payment slabs?
+complex	Is the vendor recommendation supported by the underlying pricing and delivery data?
+complex	Recommend the cheapest equipment configuration that includes all compulsory add-ons.
+simple	Extract the validity clause including the footnote.
+simple	Read the printed expiry date for this batch.
+simple	Any mention of part shipments?
+complex	Reconcile gross, taxable and payable amounts for every GST rate.
+simple	What's the grand total in words?
+complex	Which quantity bands overlap and what ambiguity does that create at the cutoff?
+complex	Find the break-even month for renting versus buying the concentrator.
+simple	Count the distinct brands in this offer.
+simple	Copy the two prices for the different pack sizes.
+complex	Would switching to express delivery help if dispatch is subject to stock clearance?
+simple	Add the printed packing and forwarding charges.
+simple	How much was added to or subtracted from the total as round-off?
+simple	What is the maker's stated rationale for charging more?
+simple	Transcribe every line showing the tax or freight amount.
+simple	What are the payment terms for this vendor?
+complex	Estimate the payable range if the vendor hasn't specified a rate at the exact threshold.
+simple	Quote the threshold that triggers their bulk pricing.
+complex	Compare the maximum cash tied up under both deposit options.
+simple	What unit does this row use for supply?
+simple	Supplier GSTIN as printed?
+simple	Is the discount expressed in rupees or percent?
+simple	What's 5% of the quoted taxable amount?
+simple	Which delivery dates are marked tentative?
+simple	How much does the vendor charge per strip according to the quote?
+simple	What figure does the summary provide for projected savings?

@@ -1,0 +1,201 @@
+complexity	query
+simple	What unit is used in the net content column?
+complex	Can we avoid late charges by paying on day 30 under the two different grace periods listed?
+complex	Are we better off ordering to the minimum or paying the small-order surcharge?
+complex	Which warranty gives better coverage for the quoted accessories despite the shorter term?
+complex	Infer the earliest possible delivery by combining production and transport schedules.
+complex	Derive the final discount from both slab incentives and the subsequent clawback.
+simple	From the offered terms, give the settlement currency.
+simple	How is the pack described for cefixime?
+simple	Show the quoted transport charge for the remote site.
+simple	Which warehouse is listed as the ship-from location?
+complex	Determine whether a dash in the rate column means included or unpriced from the other lines.
+complex	Would paying for priority packing change the earliest available dispatch slot?
+complex	Assess whether the rate guarantee ends before the final scheduled shipment.
+simple	Quote validity in days pls
+complex	Verify whether the printed margin was calculated on selling price or purchase price and explain the difference.
+complex	Apportion the transit premium across the insured products only, then compare landed rates.
+simple	Is the quoted product a vial or an ampoule according to its description?
+complex	Explain what the missing issue date prevents us from verifying about this offer.
+simple	I only want the next dispatch date as stated.
+simple	I need the potency the vendor has written for insulin glargine.
+complex	Reconcile the price per hundred with the amount charged for the fractional lot.
+simple	Extract the liquid volume per bottle for each SKU.
+simple	Are prices described as inclusive or exclusive of taxes in this quote?
+complex	Estimate the final payable amount if it is paid after two successive due dates.
+complex	If the first two payment milestones happen together, how much cash would be needed immediately?
+complex	Why does the effective tax percentage differ from every rate in the table?
+simple	Repeat the credit period given by the supplier.
+complex	Go beyond the rates and evaluate the impact of the year-end credit.
+simple	Nominal GST percentage on the ketorolac line?
+complex	Explain how starting the warranty at dispatch affects coverage after installation.
+simple	Skip the evaluation and give the rates verbatim.
+complex	Determine which price supersedes the other given two conflicting effective dates.
+simple	Read back the storage temperature range in the quotation.
+simple	Find the line headed landed cost and copy its value.
+complex	Would taking the bonus stock instead of the cash allowance push us above the freight limit?
+simple	What volume is stated on the price protection clause?
+simple	Which medicine has the printed item code BX-4?
+complex	Identify duplicate fees between the setup package and the separately priced training sessions.
+simple	Which label says the goods are returnable?
+complex	Compare the last possible arrival dates for ready stock and made-to-order items.
+complex	Determine whether the promised same-day delivery is feasible after the booking cutoff.
+simple	Extract only the delivery fee that is explicitly shown.
+simple	What delivery window does the offer promise?
+complex	Can we assemble 35 full sets from the accessories and base units on offer?
+complex	Does the summary tax match the individual rates after excluding exempt items?
+simple	Give the item numbers that explicitly say backordered.
+complex	Which bundle of separately priced components is equivalent to the quoted kit at lower cost?
+complex	Why does adding the three line totals fail to recover the payable balance?
+simple	Show the amount stated beside refundable deposit.
+complex	Is a longer credit period worth losing the cash rebate in this deal?
+complex	Which per-tablet price is cheaper once you convert packs and apply the bulk scheme?
+simple	Return a JSON object with the quote date, reference and currency.
+complex	Work out which shipping slab applies to a pallet of the quoted cartons.
+complex	Find the lowest spend that covers 24 litres using full cans only.
+simple	How many strips does the supplier say are in stock?
+simple	What is the product description beside item 07?
+complex	Determine if the packing fee was included in the taxable subtotal.
+complex	Is the vendor's all-inclusive service plan cheaper than paying separately for three calibrations?
+simple	Show the raw discount percentages side by side.
+simple	Show the drug licence category as it appears in the header.
+complex	Which of the quoted syrups is better value per 100 mL?
+simple	Only extract the line about free stock; no ranking is needed.
+complex	Estimate the range of net prices if the rebate base is ambiguous.
+complex	Does the offer guarantee refrigeration all the way to the delivery address? Justify using the exclusions.
+complex	Which of the two readings of the blurred decimal is supported by the extended price?
+simple	Which city is the supplier based in?
+complex	Calculate the applicable liquidated damages taking the grace period and cap into account.
+simple	Count how many medicine lines are present.
+simple	Where is the lot identifier shown and what does it say?
+complex	Check for inconsistencies between the minimum residual shelf life and the lot dates at delivery.
+complex	What mix of the quoted sizes would leave the fewest spare gloves for 180 pairs?
+complex	Is the near-expiry discount enough to cover losing one box in every five?
+simple	What landed cost did the supplier already calculate for SKU 42?
+simple	List the catheter sizes in French units.
+complex	Which total is supportable if the rate column includes GST but the footer says tax extra?
+simple	How are the units of measure written on each row?
+complex	Can those different discount percentages give the same final unit cost?
+simple	Give me the vendor's postal code, including any leading zero.
+simple	Copy all lines that mention liquidated damages.
+complex	Rank the optional extras by how much they add to the three-year cost.
+simple	How many disposable masks are included per quoted pouch?
+complex	Apportion the handling fee across line items in proportion to chargeable volume.
+complex	Derive the effective price when the bonus quantity is supplied at year end.
+complex	Trace the repeated page subtotal through to the final amount and check for double counting.
+complex	Which mask pack costs less per piece when the inner pouches are counted?
+simple	Copy the phrase explaining the penalty in the supplier's note.
+simple	Put each expiry in ISO date format.
+complex	Do the dimensions printed in inches and millimetres describe equivalent dressing sizes?
+complex	Model the impact if purchases fall below the volume covered by price protection.
+complex	Assess the risk of a gap between dispatch and the start of transit insurance.
+simple	Summarise the listed products in three columns with their quoted quantities and rates.
+simple	Which rows have a dash instead of a price?
+complex	If we remove the out-of-stock size, will the balance still qualify for wholesale pricing?
+complex	Decide if these insulin lines have matching concentrations despite different strength units.
+complex	Can the introductory rebate and the loyalty credit both apply under the exclusions shown?
+simple	Does the schedule explicitly state a licence expiry date?
+simple	If there's no expiry on the quote, output null.
+complex	Decide whether the refundable cylinder deposit is included in the amount due today.
+complex	Compare old and new totals and isolate the reason for the change.
+simple	What is the warranty end date printed for the infusion pump?
+complex	How much delay would exhaust the shipping buffer in the quoted timetable?
+simple	Pull out the paracetamol unit rate in the signed quote.
+simple	Who signed the quotation?
+complex	Which return option minimises deductions for a damaged shipment?
+simple	What does the vendor say about returning empty containers?
+simple	Any clause on transit insurance in this quote?
+complex	Investigate the mismatch between the address tied to the GST number and the remittance address.
+complex	Is the offered box size viable when order quantities must be multiples of the master case?
+complex	Don't assume the missing delivery charge is zero. How high could it be before pickup becomes cheaper?
+complex	Reconstruct the prices hidden by the stamp wherever the remaining numbers allow it.
+complex	Which batches would fail a 75% remaining shelf-life threshold on the promised arrival date?
+complex	Why do insurance charges not scale in proportion to the shipment values?
+simple	Read off the vendor's stated reason for replacing the price sheet.
+simple	How much advance payment does the quote request?
+complex	Identify the cheaper delivery option for a shipment exactly at the weight cutoff.
+complex	Identify likely duplicate line items caused by the page break and estimate their value.
+complex	Determine how many paid packs are needed to receive 115 packs including the scheme quantity.
+complex	Does the page numbering suggest a missing section that could affect the price?
+complex	Can the quotation be accepted on 15 May if the issue date counts as day one?
+simple	Add the three printed line totals for me.
+simple	Read the note below the vendor's stamp.
+simple	Is the offer marked provisional anywhere?
+simple	Show the order minimum for the ampoules.
+simple	Does the quote mention an alternative brand for line 4?
+complex	Work out which rounding rule reproduces the quoted net figure across all pages.
+complex	Summarise the financial tradeoffs and recommend an order mix.
+simple	What is the cost per refill printed beside the cylinder deposit?
+simple	Show each price, including the crossed-out one, with its label.
+simple	Does the supplier list a local distributor on the quote?
+simple	Show the goods value and the tax amount in separate columns.
+simple	What is the difference between the two printed delivery fees in rupees?
+simple	Please tell me what date this quotation is valid until.
+simple	Convert the quoted 2500 mL can size to litres.
+complex	Assess the procurement implications of accepting the offered substitute.
+complex	Draft clarification questions for the vendor based on conflicting dates and unexplained charges.
+complex	Which products account for most of the discount once quantities are considered?
+simple	Is a manufacturer printed for this saline item?
+complex	Can the replacement window close before the quoted inspection period ends?
+complex	Which assortment meets the assorted-box rule at the lowest total cost?
+simple	Give the signed quotation date in YYYY-MM-DD format.
+simple	Give me the written description of the quantity-break scheme.
+complex	Explain why the advertised 20% saving isn't reflected in the unit price.
+simple	CSV please: drug code, strength, units in pack and amount as printed.
+simple	Which trade name is attached to the generic description?
+simple	Count the items with a positive bonus quantity.
+simple	What's the quote ID next to the barcode?
+complex	Normalise the test kit prices by the number of tests, excluding control strips.
+simple	Divide the stated strip price by its tablet count.
+simple	Copy the quoted dispatch schedule without estimating arrival.
+simple	List the rupee amounts beside the three payment milestones.
+complex	Can we tell from the quote whether the blank GST field represents zero tax?
+complex	What order size would break even between the quantity-break scheme and flat-rate offer?
+simple	Could you tell me the expiration date for batch J9?
+simple	Return the final-discount number the vendor printed; leave the computation alone.
+simple	Just the recurring service charges in a table please.
+simple	Add up the quoted CGST amounts on page two.
+simple	Does the quote explicitly mention a transport fee?
+simple	Which line mentions a non-refundable booking fee?
+complex	Estimate the loss on cancelling after production starts, including any recoverable deposit.
+complex	Determine the exchange rate at which the import surcharge cancels out the foreign currency discount.
+simple	What is the stated accuracy of the quoted digital thermometer?
+complex	Resolve the conflict between the supplier's exchange promise and the final-sale footnote.
+simple	Don't infer a delivery date; show the one in the offer if present.
+complex	Can we reduce transport costs by combining dispatches under the quoted per-kilo tariff?
+simple	Does the centrifuge price include training according to the description?
+complex	Compare the refill plans after allowing for the cost of two unreturned cylinders.
+simple	Ignore the old totals for this lookup and return the new total as stated.
+simple	Quote the registered supplier name on this letterhead.
+simple	Read the box size from the offered presentation.
+complex	Compare the cost of taking the next price break with paying the higher rate on 48 boxes.
+complex	Evaluate the exposure created by advance payment if delivery slips a month.
+simple	Which rows contain the literal word substitute?
+complex	Compare the financing burden of these milestone schedules.
+complex	Estimate the first-year cost of the analyser including the minimum reagent commitment.
+complex	Estimate the highest possible payable amount using the stated ranges for incidental fees.
+simple	Return the scheduled installment dates in their original order.
+complex	Work out whether the price for catheters is per dozen or per piece from the line total.
+complex	List the mandatory fees and then assess whether the advertised all-in price is accurate.
+complex	Is the seasonal offer still worthwhile when its compulsory handling fee is included?
+complex	Which clause should take precedence when the cover page promises fixed rates but the annexure allows revisions?
+simple	What is the cash-on-delivery amount stated on page one?
+simple	What name is printed under beneficiary?
+simple	Is an HSN code present on line 5?
+simple	Copy down the free-case offer, including its small print.
+simple	Retrieve the freight surcharge printed under the totals.
+complex	Would choosing the returnable offer compensate for the higher pack price?
+complex	Does the quoted free quantity make sense if the scheme applies only to complete dozens?
+simple	Multiply the quoted per-vial rate by the quantity on line 2.
+complex	Explain why the same product code appears under two different units of sale.
+complex	Will the first instalment of stock arrive before the balance payment falls due?
+simple	Mark any empty batch-number fields as missing.
+complex	Reconstruct the principal used to compute the finance charge and compare it with the unpaid amount.
+simple	Give me the amount in the field labelled effective price.
+simple	Show only the lines with a blank vendor SKU.
+simple	Tell me the quoted pack price; the items are already in the same units.
+simple	List the scheduled transport stops in the order the vendor recorded them.
+complex	Which payment method works out cheaper after the convenience fee and instant rebate?
+simple	Get me the exact early-payment discount wording.
+simple	Leave the rebate blank if the document does not give it.
+complex	Could a single omitted row explain the gap between the subtotal and the taxable amount?
